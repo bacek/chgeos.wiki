@@ -11,7 +11,7 @@ AMD Ryzen 3900x, 128GB of memory, my main desktop machine with crap load of stuf
 Results are quite terrible. As expected.
 
 
-```
+
 | Query  |      min |      avg |      max |
 |--------|----------|----------|----------|
 | Q1     |    297ms |    329ms |    401ms |
@@ -26,6 +26,7 @@ Results are quite terrible. As expected.
 | Q11    |  TIMEOUT |  TIMEOUT |  TIMEOUT |
 | Q12    |  TIMEOUT |  TIMEOUT |  TIMEOUT |
 
-```
 
 Q2 is disabled, because it crashes Clickhouse.
+q10 is failed actually.
+
